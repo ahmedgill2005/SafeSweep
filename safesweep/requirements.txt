@@ -1,0 +1,6 @@
+psutil>=6.0,<8
+rich>=13.7,<16
+streamlit>=1.50,<2
+pandas>=2.2,<4
+mcp>=2.3,<3
+pytest>=8.0,<10

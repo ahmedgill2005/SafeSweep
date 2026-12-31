@@ -1,0 +1,1597 @@
+{
+  "id": "dcb46f8a",
+  "workspace": "demo_workspace",
+  "profile": "balanced",
+  "target_bytes": 0,
+  "max_minutes": 30,
+  "items": [
+    {
+      "id": "1e643ad8",
+      "path": "sales-api/.venv",
+      "kind": "venv",
+      "project": "sales-api",
+      "size": 116140308,
+      "files": 3,
+      "newest": 1793534935.0107734,
+      "fingerprint": "8cdfb570e1ec9698d51954c424555500dc07209d19f6e74434b50e3d8445b26b",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "has_recipe",
+        "in_git_repo",
+        "kind:dependency"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "python -m venv .venv && pip install -r requirements.txt",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R1",
+          "kind:dependency + has_recipe",
+          "rebuildable",
+          "a manifest next to it can reinstall it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9991534647478534,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.9563
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9949
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9992
+        ]
+      ],
+      "space_value": 68.0426048791496,
+      "risk_cost": 0.025396057564398555,
+      "rebuild_cost": 8.214,
+      "minutes": 2.738,
+      "utility": 59.8032088215852
+    },
+    {
+      "id": "75109e72",
+      "path": "vision-lab/ml_env",
+      "kind": "venv",
+      "project": "vision-lab",
+      "size": 74354554,
+      "files": 3,
+      "newest": 1793534935.0107734,
+      "fingerprint": "039fed9e5a6e13e4c9ebe9c42d2d291ceca7fa3b4c59f0a21571ec2271353518",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "has_recipe",
+        "in_git_repo",
+        "kind:dependency"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "python -m venv ml_env && pip install -r requirements.txt",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R1",
+          "kind:dependency + has_recipe",
+          "rebuildable",
+          "a manifest next to it can reinstall it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9585798816568047,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9586
+        ]
+      ],
+      "space_value": 61.6812107552715,
+      "risk_cost": 1.2426035502958577,
+      "rebuild_cost": 7.419,
+      "minutes": 2.473,
+      "utility": 53.01960720497564
+    },
+    {
+      "id": "166c97c2",
+      "path": "quick-test/venv",
+      "kind": "venv",
+      "project": ".",
+      "size": 77133281,
+      "files": 3,
+      "newest": 1793534935.0107734,
+      "fingerprint": "caa6ec63ab0a11fec22d0c3f656f658d5327ba80477159204aaa6998b0bf38cd",
+      "facts": [
+        "active_project",
+        "kind:dependency"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "marker_near": false,
+        "signature_match": true
+      },
+      "recipe": "",
+      "group": "",
+      "status": "REVIEW",
+      "trace": [],
+      "confidence": 0.9216867469879518,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "marker_near",
+          false,
+          0.154,
+          0.5667
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9217
+        ]
+      ],
+      "space_value": 62.20330516591023,
+      "risk_cost": 2.349397590361445,
+      "rebuild_cost": 7.470000000000001,
+      "minutes": 2.49,
+      "utility": 52.38390757554879
+    },
+    {
+      "id": "9625104b",
+      "path": "shop-frontend/node_modules",
+      "kind": "node_modules",
+      "project": "shop-frontend",
+      "size": 48161100,
+      "files": 6,
+      "newest": 1793534935.0107734,
+      "fingerprint": "010c9ba7dae734b09702a65660868d96c536103527a82c82fcb44b8eb3dba82b",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "has_recipe",
+        "in_git_repo",
+        "kind:dependency"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "npm ci",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R1",
+          "kind:dependency + has_recipe",
+          "rebuildable",
+          "a manifest next to it can reinstall it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9991534647478534,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.9563
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9949
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9992
+        ]
+      ],
+      "space_value": 55.52438681904298,
+      "risk_cost": 0.025396057564398555,
+      "rebuild_cost": 3.69,
+      "minutes": 1.23,
+      "utility": 51.80899076147858
+    },
+    {
+      "id": "3f969b75",
+      "path": "old-widget/node_modules",
+      "kind": "node_modules",
+      "project": ".",
+      "size": 39290148,
+      "files": 6,
+      "newest": 1793534935.0107734,
+      "fingerprint": "5d32cc184e6fefe2925e82f0b9eb2dc9c1daf0a3b8d59042826c13e89f3af78f",
+      "facts": [
+        "active_project",
+        "kind:dependency"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "marker_near": false,
+        "signature_match": true
+      },
+      "recipe": "",
+      "group": "",
+      "status": "REVIEW",
+      "trace": [],
+      "confidence": 0.9216867469879518,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "marker_near",
+          false,
+          0.154,
+          0.5667
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9217
+        ]
+      ],
+      "space_value": 52.6566211335856,
+      "risk_cost": 2.349397590361445,
+      "rebuild_cost": 3.561,
+      "minutes": 1.187,
+      "utility": 46.746223543224154
+    },
+    {
+      "id": "0ed9f0aa",
+      "path": "forked-lib/.venv",
+      "kind": "venv",
+      "project": "forked-lib",
+      "size": 35169306,
+      "files": 5,
+      "newest": 1793534935.0107734,
+      "fingerprint": "7b665279e096188005753e0cdd284c91874d89cf3c5cdf39a55ab1713f164cc4",
+      "facts": [
+        "active_project",
+        "contains_repo",
+        "has_recipe",
+        "kind:dependency"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "marker_near": true,
+        "signature_match": true
+      },
+      "recipe": "python -m venv .venv && pip install -r requirements.txt",
+      "group": "",
+      "status": "BLOCKED",
+      "trace": [
+        [
+          "S4",
+          "contains_repo",
+          "protected",
+          "contains another Git repository"
+        ],
+        [
+          "R1",
+          "kind:dependency + has_recipe",
+          "rebuildable",
+          "a manifest next to it can reinstall it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D1",
+          "protected",
+          "BLOCKED",
+          "a protected item can never be moved"
+        ]
+      ],
+      "confidence": 0.9949421965317918,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.9563
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9949
+        ]
+      ],
+      "space_value": 51.101988450263846,
+      "risk_cost": 0.151734104046245,
+      "rebuild_cost": 6.672000000000001,
+      "minutes": 2.224,
+      "utility": 44.278254346217594
+    },
+    {
+      "id": "899cf7f9",
+      "path": "offline-demo/node_modules",
+      "kind": "node_modules",
+      "project": "offline-demo",
+      "size": 19430118,
+      "files": 6,
+      "newest": 1793534935.0107734,
+      "fingerprint": "801270a51bdbfaaac82960e6f7efff6a7d4714c9bbd197a607d6b42668c00a85",
+      "facts": [
+        "has_recipe",
+        "kind:dependency",
+        "pinned"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "marker_near": true,
+        "signature_match": true
+      },
+      "recipe": "npm install",
+      "group": "",
+      "status": "BLOCKED",
+      "trace": [
+        [
+          "S6",
+          "pinned",
+          "protected",
+          "the user pinned it with .safesweepkeep"
+        ],
+        [
+          "R1",
+          "kind:dependency + has_recipe",
+          "rebuildable",
+          "a manifest next to it can reinstall it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D1",
+          "protected",
+          "BLOCKED",
+          "a protected item can never be moved"
+        ]
+      ],
+      "confidence": 0.9949421965317918,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.9563
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9949
+        ]
+      ],
+      "space_value": 42.876203766294324,
+      "risk_cost": 0.151734104046245,
+      "rebuild_cost": 1.093,
+      "minutes": 1.093,
+      "utility": 41.63146966224808
+    },
+    {
+      "id": "c9860943",
+      "path": "hand-tuned/dist",
+      "kind": "build",
+      "project": "hand-tuned",
+      "size": 15597605,
+      "files": 4,
+      "newest": 1793534935.0107734,
+      "fingerprint": "376c5590b06d5431d9c30ebeaaf33e2a6c9906f3ff1febd3ad4e75e999125ee6",
+      "facts": [
+        "git_ignored",
+        "has_recipe",
+        "in_git_repo",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "npm run build",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9585798816568047,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9586
+        ]
+      ],
+      "space_value": 39.886878935002336,
+      "risk_cost": 1.6568047337278102,
+      "rebuild_cost": 2.149,
+      "minutes": 2.149,
+      "utility": 36.081074201274525
+    },
+    {
+      "id": "4b0cc9d4",
+      "path": "server/old_server.log",
+      "kind": "log",
+      "project": ".",
+      "size": 11010048,
+      "files": 1,
+      "newest": 1790942935.0107734,
+      "fingerprint": "300c91193837cdcd5d0d2b73cb57713e7f45890c0857a02d0c94aac629d6109e",
+      "facts": [
+        "active_project",
+        "kind:log"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "signature_match": true
+      },
+      "recipe": "not rebuilt; the application writes new logs",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R7",
+          "kind:log",
+          "recoverable",
+          "the log has not changed for 30 days"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9870967741935484,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9871
+        ]
+      ],
+      "space_value": 35.23561956057013,
+      "risk_cost": 0.32258064516129115,
+      "rebuild_cost": 0.30000000000000004,
+      "minutes": 0.1,
+      "utility": 34.61303891540884
+    },
+    {
+      "id": "8b532a2b",
+      "path": "Downloads/slides (1).pdf",
+      "kind": "duplicate",
+      "project": ".",
+      "size": 9154068,
+      "files": 1,
+      "newest": 1793534935.0107734,
+      "fingerprint": "bd79d76f9a41eebbe3f84db3fbc31fcddd042d255037497304027205accb9592",
+      "facts": [
+        "active_project",
+        "copy_name",
+        "kind:duplicate"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "signature_match": true
+      },
+      "recipe": "not rebuilt; an identical copy is kept",
+      "group": "090ef74a6f1d",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R4",
+          "kind:duplicate + copy_name",
+          "redundant",
+          "same content as another file and named like a copy"
+        ],
+        [
+          "R6",
+          "redundant",
+          "recoverable",
+          "an identical copy exists"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9870967741935484,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9871
+        ]
+      ],
+      "space_value": 32.82439737132451,
+      "risk_cost": 0.3870967741935494,
+      "rebuild_cost": 0.30000000000000004,
+      "minutes": 0.1,
+      "utility": 32.13730059713096
+    },
+    {
+      "id": "1a1fa042",
+      "path": "payments/dist",
+      "kind": "build",
+      "project": "payments",
+      "size": 8559028,
+      "files": 4,
+      "newest": 1793534935.0107734,
+      "fingerprint": "2db55ff4297c062a70cd87881654f44fd2e5d31be0628329f6d1009023e2babb",
+      "facts": [
+        "git_ignored",
+        "has_recipe",
+        "has_secret",
+        "in_git_repo",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "npm run build",
+      "group": "",
+      "status": "BLOCKED",
+      "trace": [
+        [
+          "S2",
+          "has_secret",
+          "protected",
+          "contains a key, password or .env file"
+        ],
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D1",
+          "protected",
+          "BLOCKED",
+          "a protected item can never be moved"
+        ]
+      ],
+      "confidence": 0.9585798816568047,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9586
+        ]
+      ],
+      "space_value": 31.957452575232253,
+      "risk_cost": 1.6568047337278102,
+      "rebuild_cost": 2.082,
+      "minutes": 2.082,
+      "utility": 28.218647841504442
+    },
+    {
+      "id": "ead73a02",
+      "path": "landing-page/dist",
+      "kind": "build",
+      "project": "landing-page",
+      "size": 12163494,
+      "files": 3,
+      "newest": 1793534935.0107734,
+      "fingerprint": "c04f81b1e044f83d0aed1b8d6279a542779293176440792732a981d2745e567e",
+      "facts": [
+        "has_recipe",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true
+      },
+      "recipe": "npm run build",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.7941176470588235,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ]
+      ],
+      "space_value": 36.55353182634059,
+      "risk_cost": 8.235294117647062,
+      "rebuild_cost": 2.116,
+      "minutes": 2.116,
+      "utility": 26.202237708693527
+    },
+    {
+      "id": "ee219064",
+      "path": "robot-arm/build",
+      "kind": "build",
+      "project": "robot-arm",
+      "size": 9395240,
+      "files": 1,
+      "newest": 1793534935.0107734,
+      "fingerprint": "0eedf26ed6a61a7cc935953e2f5bafbb7307de9d677397c85b6bd135ce858bb6",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "has_recipe",
+        "in_git_repo",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "cmake -B build && cmake --build build",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9585798816568047,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9586
+        ]
+      ],
+      "space_value": 33.16145609680222,
+      "risk_cost": 1.6568047337278102,
+      "rebuild_cost": 6.27,
+      "minutes": 2.09,
+      "utility": 25.23465136307441
+    },
+    {
+      "id": "83c757b2",
+      "path": "Downloads/photos (1).zip",
+      "kind": "duplicate",
+      "project": ".",
+      "size": 4577034,
+      "files": 1,
+      "newest": 1793534935.0107734,
+      "fingerprint": "e5f230f8f66704dc958a141ab4fda9c927eef4786c7a87baa7bb74ad5b5b4bfa",
+      "facts": [
+        "active_project",
+        "copy_name",
+        "kind:duplicate"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "signature_match": true
+      },
+      "recipe": "not rebuilt; an identical copy is kept",
+      "group": "19e536452b92",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R4",
+          "kind:duplicate + copy_name",
+          "redundant",
+          "same content as another file and named like a copy"
+        ],
+        [
+          "R6",
+          "redundant",
+          "recoverable",
+          "an identical copy exists"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9870967741935484,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9871
+        ]
+      ],
+      "space_value": 24.235781094334847,
+      "risk_cost": 0.3870967741935494,
+      "rebuild_cost": 0.30000000000000004,
+      "minutes": 0.1,
+      "utility": 23.548684320141298
+    },
+    {
+      "id": "7b689c81",
+      "path": "Downloads/photos (2).zip",
+      "kind": "duplicate",
+      "project": ".",
+      "size": 4577034,
+      "files": 1,
+      "newest": 1793534935.0107734,
+      "fingerprint": "e5f230f8f66704dc958a141ab4fda9c927eef4786c7a87baa7bb74ad5b5b4bfa",
+      "facts": [
+        "active_project",
+        "copy_name",
+        "kind:duplicate"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "signature_match": true
+      },
+      "recipe": "not rebuilt; an identical copy is kept",
+      "group": "19e536452b92",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R4",
+          "kind:duplicate + copy_name",
+          "redundant",
+          "same content as another file and named like a copy"
+        ],
+        [
+          "R6",
+          "redundant",
+          "recoverable",
+          "an identical copy exists"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9870967741935484,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9871
+        ]
+      ],
+      "space_value": 24.235781094334847,
+      "risk_cost": 0.3870967741935494,
+      "rebuild_cost": 0.30000000000000004,
+      "minutes": 0.1,
+      "utility": 23.548684320141298
+    },
+    {
+      "id": "2b86a816",
+      "path": "server/today.log",
+      "kind": "log",
+      "project": ".",
+      "size": 4141875,
+      "files": 1,
+      "newest": 1798632535.0107734,
+      "fingerprint": "e44e6b4b8e8db5cd78027daf9a431f66d5efe2f836d507af89229fbba1eca64d",
+      "facts": [
+        "active_project",
+        "kind:log",
+        "recent_log"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "signature_match": true
+      },
+      "recipe": "not rebuilt; the application writes new logs",
+      "group": "",
+      "status": "REVIEW",
+      "trace": [],
+      "confidence": 0.9870967741935484,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9871
+        ]
+      ],
+      "space_value": 23.074284696018946,
+      "risk_cost": 0.32258064516129115,
+      "rebuild_cost": 0.30000000000000004,
+      "minutes": 0.1,
+      "utility": 22.451704050857654
+    },
+    {
+      "id": "5e838183",
+      "path": "shop-frontend/dist",
+      "kind": "build",
+      "project": "shop-frontend",
+      "size": 6081753,
+      "files": 3,
+      "newest": 1793534935.0107734,
+      "fingerprint": "6e09eb55c4c7e6d4270ec76d79e95e5500653a02bdf49822b86c1bbc1851c92d",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "has_recipe",
+        "in_git_repo",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "npm run build",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9585798816568047,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9586
+        ]
+      ],
+      "space_value": 27.655372148177367,
+      "risk_cost": 1.6568047337278102,
+      "rebuild_cost": 6.1739999999999995,
+      "minutes": 2.058,
+      "utility": 19.824567414449557
+    },
+    {
+      "id": "b994d865",
+      "path": "thesis-tool/build",
+      "kind": "build",
+      "project": "thesis-tool",
+      "size": 5557452,
+      "files": 2,
+      "newest": 1793534935.0107734,
+      "fingerprint": "c16057d8034dbac036c345f59b9f09223ff053060dd71cf38b37030ce29d37fd",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "has_recipe",
+        "has_user_content",
+        "in_git_repo",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "python -m build",
+      "group": "",
+      "status": "BLOCKED",
+      "trace": [
+        [
+          "S3",
+          "has_user_content",
+          "protected",
+          "contains files a person probably made"
+        ],
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D1",
+          "protected",
+          "BLOCKED",
+          "a protected item can never be moved"
+        ]
+      ],
+      "confidence": 0.9585798816568047,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9586
+        ]
+      ],
+      "space_value": 26.553516539000093,
+      "risk_cost": 1.6568047337278102,
+      "rebuild_cost": 6.159,
+      "minutes": 2.053,
+      "utility": 18.737711805272284
+    },
+    {
+      "id": "fe24854c",
+      "path": "static-site/dist",
+      "kind": "build",
+      "project": "static-site",
+      "size": 24274546,
+      "files": 3,
+      "newest": 1793534935.0107734,
+      "fingerprint": "5cb379d0b928eb4570ba52de8780ebcebd4cee4c4f49969efc05ade467e02ce9",
+      "facts": [
+        "git_tracked",
+        "has_recipe",
+        "in_git_repo",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": true,
+        "git_ignored": false
+      },
+      "recipe": "npm run build",
+      "group": "",
+      "status": "BLOCKED",
+      "trace": [
+        [
+          "S1",
+          "git_tracked",
+          "protected",
+          "files inside are tracked by Git, so they are source material"
+        ],
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D1",
+          "protected",
+          "BLOCKED",
+          "a protected item can never be moved"
+        ]
+      ],
+      "confidence": 0.3121387283236993,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.7941
+        ],
+        [
+          "git_ignored",
+          false,
+          0.118,
+          0.3121
+        ]
+      ],
+      "space_value": 45.93951944817411,
+      "risk_cost": 27.514450867052027,
+      "rebuild_cost": 2.232,
+      "minutes": 2.232,
+      "utility": 16.193068581122084
+    },
+    {
+      "id": "69b3889f",
+      "path": "sales-api/__pycache__",
+      "kind": "pycache",
+      "project": "sales-api",
+      "size": 1268776,
+      "files": 1,
+      "newest": 1793534935.0107734,
+      "fingerprint": "8a025b70dab3002a1401b270bc2887368c0145dcd850062d29b622c0e0c40d4d",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "in_git_repo",
+        "kind:cache"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "recreated automatically by Python",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R3",
+          "kind:cache",
+          "rebuildable",
+          "caches are recreated automatically"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9978260869565218,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9871
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9978
+        ]
+      ],
+      "space_value": 11.440457719574162,
+      "risk_cost": 0.021739130434782483,
+      "rebuild_cost": 0.30000000000000004,
+      "minutes": 0.1,
+      "utility": 11.118718589139378
+    },
+    {
+      "id": "932b70a4",
+      "path": "sales-api/.pytest_cache",
+      "kind": "tool_cache",
+      "project": "sales-api",
+      "size": 325102,
+      "files": 2,
+      "newest": 1793534935.0107734,
+      "fingerprint": "299cc9c1cad5635643be2e7b65fc758b75e05d6561d2c0e2f7a86bdaca28ebe2",
+      "facts": [
+        "active_project",
+        "git_ignored",
+        "in_git_repo",
+        "kind:cache"
+      ],
+      "evidence": {
+        "specific_name": true,
+        "signature_match": true,
+        "git_ignored": true
+      },
+      "recipe": "recreated automatically by the tool",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R3",
+          "kind:cache",
+          "rebuildable",
+          "caches are recreated automatically"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.9978260869565218,
+      "belief_steps": [
+        [
+          "specific_name",
+          true,
+          8.5,
+          0.8947
+        ],
+        [
+          "signature_match",
+          true,
+          9.0,
+          0.9871
+        ],
+        [
+          "git_ignored",
+          true,
+          6.0,
+          0.9978
+        ]
+      ],
+      "space_value": 3.896124350190626,
+      "risk_cost": 0.021739130434782483,
+      "rebuild_cost": 0.30000000000000004,
+      "minutes": 0.1,
+      "utility": 3.574385219755844
+    },
+    {
+      "id": "71d1e8d4",
+      "path": "legacy-web/build",
+      "kind": "build",
+      "project": "legacy-web",
+      "size": 6490705,
+      "files": 2,
+      "newest": 1793534935.0107734,
+      "fingerprint": "0a5ec4f8c8336db3949ee76b9921304f9e8a0da82e46aefb294782186ce419ca",
+      "facts": [
+        "has_recipe",
+        "kind:generated",
+        "name_generic"
+      ],
+      "evidence": {
+        "specific_name": false,
+        "marker_near": true,
+        "signature_match": false
+      },
+      "recipe": "npm run build",
+      "group": "",
+      "status": "ELIGIBLE",
+      "trace": [
+        [
+          "R2",
+          "kind:generated + has_recipe",
+          "rebuildable",
+          "a build file next to it can regenerate it"
+        ],
+        [
+          "R5",
+          "rebuildable",
+          "recoverable",
+          "it can be rebuilt"
+        ],
+        [
+          "D2",
+          "recoverable",
+          "ELIGIBLE",
+          "recoverable and no hazard was found"
+        ]
+      ],
+      "confidence": 0.04545454545454544,
+      "belief_steps": [
+        [
+          "specific_name",
+          false,
+          0.167,
+          0.1429
+        ],
+        [
+          "marker_near",
+          true,
+          2.571,
+          0.3
+        ],
+        [
+          "signature_match",
+          false,
+          0.111,
+          0.0455
+        ]
+      ],
+      "space_value": 28.45995513614545,
+      "risk_cost": 38.18181818181819,
+      "rebuild_cost": 2.062,
+      "minutes": 2.062,
+      "utility": -11.783863045672737
+    }
+  ],
+  "reasons": {
+    "83c757b2": "selected",
+    "7b689c81": "left out by constraint: last remaining copy",
+    "8b532a2b": "selected",
+    "0ed9f0aa": "contains another Git repository",
+    "c9860943": "selected",
+    "ead73a02": "confidence 79% is below the 85% limit",
+    "71d1e8d4": "confidence 5% is below the 85% limit",
+    "899cf7f9": "the user pinned it with .safesweepkeep",
+    "3f969b75": "no manifest or build file was found to rebuild it",
+    "1a1fa042": "contains a key, password or .env file",
+    "166c97c2": "no manifest or build file was found to rebuild it",
+    "ee219064": "selected",
+    "932b70a4": "selected",
+    "1e643ad8": "selected",
+    "69b3889f": "selected",
+    "4b0cc9d4": "selected",
+    "2b86a816": "the log changed in the last 30 days",
+    "5e838183": "selected",
+    "9625104b": "left out by constraint: active project limit",
+    "fe24854c": "files inside are tracked by Git, so they are source material",
+    "b994d865": "contains files a person probably made",
+    "75109e72": "left out by constraint: active project limit"
+  },
+  "chosen": [
+    "4b0cc9d4",
+    "8b532a2b",
+    "83c757b2",
+    "69b3889f",
+    "932b70a4",
+    "1e643ad8",
+    "c9860943",
+    "ee219064",
+    "5e838183"
+  ],
+  "utility": 245.93562944196,
+  "minutes": 9.535,
+  "freed": 173549934,
+  "target_met": true,
+  "optimal": true,
+  "nodes": 340,
+  "pruned": 118,
+  "dup_groups": {
+    "19e536452b92": [
+      "Downloads/photos (1).zip",
+      "Downloads/photos (2).zip"
+    ],
+    "090ef74a6f1d": [
+      "Downloads/slides (1).pdf",
+      "Downloads/slides.pdf"
+    ]
+  }
+}

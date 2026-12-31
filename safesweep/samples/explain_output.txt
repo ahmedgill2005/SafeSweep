@@ -1,0 +1,16 @@
+payments/dist (Build output, 8.2 MB)
+Status BLOCKED. Decision: contains a key, password or .env file. Recovery: npm run build
+
+Rules fired
+  S2: has_secret => protected (contains a key, password or .env file)
+  R2: kind:generated + has_recipe => rebuildable (a build file next to it can regenerate it)
+  R5: rebuildable => recoverable (it can be rebuilt)
+  D1: protected => BLOCKED (a protected item can never be moved)
+
+Belief update, starting at 50%
+  specific_name=False: odds x0.167 -> 14.3%
+  marker_near=True: odds x2.571 -> 30.0%
+  signature_match=True: odds x9.0 -> 79.4%
+  git_ignored=True: odds x6.0 -> 95.9%
+
+Utility 28.22 = space 31.96 - risk 1.66 - rebuild 2.08

@@ -1,0 +1,28 @@
+                        Scan of demo_workspace                        
+┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┓
+┃ ID       ┃ Item                       ┃ Kind               ┃     Size ┃ Status   ┃ Belief ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━┩
+│ 83c757b2 │ Downloads/photos (1).zip   │ Duplicate copy     │   4.4 MB │ ELIGIBLE │  98.7% │
+│ 7b689c81 │ Downloads/photos (2).zip   │ Duplicate copy     │   4.4 MB │ ELIGIBLE │  98.7% │
+│ 8b532a2b │ Downloads/slides (1).pdf   │ Duplicate copy     │   8.7 MB │ ELIGIBLE │  98.7% │
+│ 0ed9f0aa │ forked-lib/.venv           │ Python environment │  33.5 MB │ BLOCKED  │  99.5% │
+│ c9860943 │ hand-tuned/dist            │ Build output       │  14.9 MB │ ELIGIBLE │  95.9% │
+│ ead73a02 │ landing-page/dist          │ Build output       │  11.6 MB │ ELIGIBLE │  79.4% │
+│ 71d1e8d4 │ legacy-web/build           │ Build output       │   6.2 MB │ ELIGIBLE │   4.5% │
+│ 899cf7f9 │ offline-demo/node_modules  │ Node packages      │  18.5 MB │ BLOCKED  │  99.5% │
+│ 3f969b75 │ old-widget/node_modules    │ Node packages      │  37.5 MB │ REVIEW   │  92.2% │
+│ 1a1fa042 │ payments/dist              │ Build output       │   8.2 MB │ BLOCKED  │  95.9% │
+│ 166c97c2 │ quick-test/venv            │ Python environment │  73.6 MB │ REVIEW   │  92.2% │
+│ ee219064 │ robot-arm/build            │ Build output       │   9.0 MB │ ELIGIBLE │  95.9% │
+│ 932b70a4 │ sales-api/.pytest_cache    │ Tool cache         │ 317.5 KB │ ELIGIBLE │  99.8% │
+│ 1e643ad8 │ sales-api/.venv            │ Python environment │ 110.8 MB │ ELIGIBLE │  99.9% │
+│ 69b3889f │ sales-api/__pycache__      │ Python bytecode    │   1.2 MB │ ELIGIBLE │  99.8% │
+│ 4b0cc9d4 │ server/old_server.log      │ Old log file       │  10.5 MB │ ELIGIBLE │  98.7% │
+│ 2b86a816 │ server/today.log           │ Old log file       │   3.9 MB │ REVIEW   │  98.7% │
+│ 5e838183 │ shop-frontend/dist         │ Build output       │   5.8 MB │ ELIGIBLE │  95.9% │
+│ 9625104b │ shop-frontend/node_modules │ Node packages      │  45.9 MB │ ELIGIBLE │  99.9% │
+│ fe24854c │ static-site/dist           │ Build output       │  23.2 MB │ BLOCKED  │  31.2% │
+│ b994d865 │ thesis-tool/build          │ Build output       │   5.3 MB │ BLOCKED  │  95.9% │
+│ 75109e72 │ vision-lab/ml_env          │ Python environment │  70.9 MB │ ELIGIBLE │  95.9% │
+└──────────┴────────────────────────────┴────────────────────┴──────────┴──────────┴────────┘
+96 files, 573.5 MB, 0.08 s

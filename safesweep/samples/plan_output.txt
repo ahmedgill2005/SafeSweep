@@ -1,0 +1,30 @@
+                                                               Plan b42ed8f2 (balanced)                                                               
+┏━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃      ┃ ID       ┃ Item                       ┃     Size ┃ Status   ┃ Belief ┃ Utility ┃ Reason                                                     ┃
+┡━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ MOVE │ 1e643ad8 │ sales-api/.venv            │ 110.8 MB │ ELIGIBLE │   100% │    59.8 │ python -m venv .venv && pip install -r requirements.txt    │
+│ MOVE │ c9860943 │ hand-tuned/dist            │  14.9 MB │ ELIGIBLE │    96% │    36.1 │ npm run build                                              │
+│ MOVE │ 4b0cc9d4 │ server/old_server.log      │  10.5 MB │ ELIGIBLE │    99% │    34.6 │ not rebuilt; the application writes new logs               │
+│ MOVE │ 8b532a2b │ Downloads/slides (1).pdf   │   8.7 MB │ ELIGIBLE │    99% │    32.1 │ not rebuilt; an identical copy is kept                     │
+│ MOVE │ ee219064 │ robot-arm/build            │   9.0 MB │ ELIGIBLE │    96% │    25.2 │ cmake -B build && cmake --build build                      │
+│ MOVE │ 83c757b2 │ Downloads/photos (1).zip   │   4.4 MB │ ELIGIBLE │    99% │    23.5 │ not rebuilt; an identical copy is kept                     │
+│ MOVE │ 5e838183 │ shop-frontend/dist         │   5.8 MB │ ELIGIBLE │    96% │    19.8 │ npm run build                                              │
+│ MOVE │ 69b3889f │ sales-api/__pycache__      │   1.2 MB │ ELIGIBLE │   100% │    11.1 │ recreated automatically by Python                          │
+│ MOVE │ 932b70a4 │ sales-api/.pytest_cache    │ 317.5 KB │ ELIGIBLE │   100% │     3.6 │ recreated automatically by the tool                        │
+│ keep │ 75109e72 │ vision-lab/ml_env          │  70.9 MB │ ELIGIBLE │    96% │    53.0 │ left out by constraint: active project limit               │
+│ keep │ 166c97c2 │ quick-test/venv            │  73.6 MB │ REVIEW   │    92% │    52.4 │ no manifest or build file was found to rebuild it          │
+│ keep │ 9625104b │ shop-frontend/node_modules │  45.9 MB │ ELIGIBLE │   100% │    51.8 │ left out by constraint: active project limit               │
+│ keep │ 3f969b75 │ old-widget/node_modules    │  37.5 MB │ REVIEW   │    92% │    46.7 │ no manifest or build file was found to rebuild it          │
+│ keep │ 0ed9f0aa │ forked-lib/.venv           │  33.5 MB │ BLOCKED  │    99% │    44.3 │ contains another Git repository                            │
+│ keep │ 899cf7f9 │ offline-demo/node_modules  │  18.5 MB │ BLOCKED  │    99% │    41.6 │ the user pinned it with .safesweepkeep                     │
+│ keep │ 1a1fa042 │ payments/dist              │   8.2 MB │ BLOCKED  │    96% │    28.2 │ contains a key, password or .env file                      │
+│ keep │ ead73a02 │ landing-page/dist          │  11.6 MB │ ELIGIBLE │    79% │    26.2 │ confidence 79% is below the 85% limit                      │
+│ keep │ 7b689c81 │ Downloads/photos (2).zip   │   4.4 MB │ ELIGIBLE │    99% │    23.5 │ left out by constraint: last remaining copy                │
+│ keep │ 2b86a816 │ server/today.log           │   3.9 MB │ REVIEW   │    99% │    22.5 │ the log changed in the last 30 days                        │
+│ keep │ b994d865 │ thesis-tool/build          │   5.3 MB │ BLOCKED  │    96% │    18.7 │ contains files a person probably made                      │
+│ keep │ fe24854c │ static-site/dist           │  23.2 MB │ BLOCKED  │    31% │    16.2 │ files inside are tracked by Git, so they are source        │
+│      │          │                            │          │          │        │         │ material                                                   │
+│ keep │ 71d1e8d4 │ legacy-web/build           │   6.2 MB │ ELIGIBLE │     5% │   -11.8 │ confidence 5% is below the 85% limit                       │
+└──────┴──────────┴────────────────────────────┴──────────┴──────────┴────────┴─────────┴────────────────────────────────────────────────────────────┘
+Selected 9 items, 165.5 MB, rebuild time about 10 min, utility 245.9
+Search: 340 nodes, 118 pruned, best possible plan

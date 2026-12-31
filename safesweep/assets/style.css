@@ -1,0 +1,62 @@
+@font-face { font-family: "Archivo Black"; src: url("app/static/ArchivoBlack-Regular.ttf"); }
+
+h1, h2, h3, .headline, .name { font-family: "Archivo Black", Arial, sans-serif !important; font-weight: 400 !important; letter-spacing: -0.02em; }
+.block-container { max-width: 1160px; padding-top: 2.5rem; }
+.headline { font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.02; margin: 0; text-wrap: balance; }
+[role="tabpanel"] { padding-top: 1.6rem; }
+.lead { color: #B8B8B8; font-size: 1.05rem; margin: .7rem 0 1.4rem; max-width: 90ch; }
+.name { font-size: 2.1rem; line-height: 1; margin: 0; }
+.tagline { margin: .4rem 0 .6rem; }
+
+.disk { display: flex; gap: 3px; height: 96px; }
+.disk div { flex-basis: 0; min-width: 4px; padding: 8px; overflow: hidden; font-size: .8rem; line-height: 1.2; overflow-wrap: anywhere; }
+.move { background: #C8102E; color: #FFF; }
+.spare { background: #8A8A8A; color: #000; }
+.unsure { background: #2E2E2E; color: #FFF; }
+.locked { background: repeating-linear-gradient(135deg, #000 0 6px, #4A4A4A 6px 9px); }
+.legend { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin: .8rem 0 1.6rem; font-size: .95rem; }
+.legend span { display: flex; align-items: center; gap: .5rem; }
+.legend i { width: 16px; height: 16px; outline: 1px solid #6A6A6A; }
+
+.row { display: grid; grid-template-columns: minmax(0, 5fr) 6rem minmax(0, 6fr); gap: 1rem; padding: .6rem 0; border-top: 1px solid #333; }
+.row b { overflow-wrap: anywhere; font-weight: 600; }
+.row .why { color: #B8B8B8; overflow-wrap: anywhere; }
+.num { font-variant-numeric: tabular-nums; text-align: right; }
+
+.steps { list-style: none; padding: 0 !important; margin: 1.6rem 0; border-bottom: 1px solid #333; }
+.steps li, .steps li:first-child { margin-left: 0 !important; }
+.steps li { display: grid; grid-template-columns: 3.2rem 9rem 1fr; align-items: baseline; padding: .9rem 0; margin: 0; border-top: 1px solid #333; }
+.steps strong { font-size: 1.15rem; }
+.steps em { font: 400 1.7rem "Archivo Black", Arial, sans-serif; color: #F0364F; }
+
+.verdict { padding: 1rem 1.2rem; margin: .4rem 0 1.4rem; font-size: 1.15rem; }
+.verdict b { display: block; font-size: 1.5rem; }
+.verdict.locked { background: #000; border: 6px solid #4A4A4A; }
+.sum { font-size: 1.15rem; }
+
+.bars { display: grid; grid-template-columns: minmax(8rem, 13rem) 1fr; gap: .6rem 1rem; align-items: center; margin: 1rem 0 1.6rem; }
+.bars .track { display: flex; align-items: center; gap: .6rem; }
+.bars .bar { height: 34px; background: #5A5A5A; }
+.bars .bar.ours { background: #C8102E; }
+
+[data-testid="stSidebar"] button { background: #000 !important; color: #FFF !important; border: 2px solid #000 !important; }
+[data-testid="stSidebar"] button:hover { background: #FFF !important; color: #000 !important; }
+[data-testid="stSidebar"] input, [data-testid="stSidebar"] [data-baseweb="select"] *, [data-testid="stSidebar"] [data-testid="stNumberInput"] button { color: #000 !important; }
+[data-testid="stSidebar"] [data-testid="stNumberInput"] button { background: #FFF !important; border: 0 !important; }
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] { color: #FFF; opacity: 1; }
+[data-testid="stTabs"] [role="tab"] p { font-size: 1.1rem; }
+[data-testid="stTabs"] [role="tab"][aria-selected="true"] p { color: #FFF; font-weight: 700; }
+[data-testid="stSidebar"] button:disabled { opacity: .45; }
+[data-testid="stSidebar"] input::placeholder { color: #595959 !important; opacity: 1; -webkit-text-fill-color: #595959; }
+[data-testid="stMarkdownContainer"] code { color: #F4F4F4; background: #262626; }
+[data-testid="stAlertContainer"] { background: #1C1C1C; color: #FFF; }
+button:focus-visible, input:focus-visible { outline: 3px solid #FFF !important; outline-offset: 2px; }
+
+@media (max-width: 700px) {
+  .block-container { padding-top: 4.5rem; }
+  .row { grid-template-columns: 1fr 5rem; }
+  .row .why { grid-column: 1 / -1; }
+  .steps li, .steps li:first-child { margin-left: 0 !important; }
+.steps li { grid-template-columns: 2.6rem 1fr; }
+  .steps li span { grid-column: 2; }
+}

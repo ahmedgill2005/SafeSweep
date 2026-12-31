@@ -1,0 +1,231 @@
+{
+  "first_seed": 1000,
+  "accuracy": {
+    "workspaces": 40,
+    "methods": {
+      "name cleaner (baseline)": {
+        "precision": 0.428,
+        "recall": 0.918,
+        "f1": 0.584,
+        "unsafe_items": 298,
+        "missed_items": 20,
+        "unsafe_mb": 5643.5,
+        "clean_workspaces": 0
+      },
+      "logic only": {
+        "precision": 0.769,
+        "recall": 1.0,
+        "f1": 0.869,
+        "unsafe_items": 73,
+        "missed_items": 0,
+        "unsafe_mb": 628.5,
+        "clean_workspaces": 1
+      },
+      "Bayes only": {
+        "precision": 0.501,
+        "recall": 0.93,
+        "f1": 0.651,
+        "unsafe_items": 225,
+        "missed_items": 17,
+        "unsafe_mb": 5045.6,
+        "clean_workspaces": 0
+      },
+      "SafeSweep (all parts)": {
+        "precision": 0.897,
+        "recall": 0.93,
+        "f1": 0.913,
+        "unsafe_items": 26,
+        "missed_items": 17,
+        "unsafe_mb": 335.9,
+        "clean_workspaces": 14
+      }
+    },
+    "safesweep_mistakes": {
+      "hand-tuned/dist": 26
+    },
+    "mean_seconds": 0.04
+  },
+  "planning": [
+    {
+      "items": 10,
+      "minutes": 10,
+      "mean_gain_pct": 12.4,
+      "mean_gain_over_ratio_pct": 1.2,
+      "csp_better": 8,
+      "runs": 30,
+      "median_nodes": 22,
+      "max_nodes": 57,
+      "all_combinations": 1024,
+      "proved_optimal": 30,
+      "median_ms": 0.0,
+      "max_ms": 0.1
+    },
+    {
+      "items": 10,
+      "minutes": 30,
+      "mean_gain_pct": 4.2,
+      "mean_gain_over_ratio_pct": 1.4,
+      "csp_better": 4,
+      "runs": 30,
+      "median_nodes": 21,
+      "max_nodes": 93,
+      "all_combinations": 1024,
+      "proved_optimal": 30,
+      "median_ms": 0.0,
+      "max_ms": 0.2
+    },
+    {
+      "items": 20,
+      "minutes": 10,
+      "mean_gain_pct": 13.3,
+      "mean_gain_over_ratio_pct": 1.2,
+      "csp_better": 13,
+      "runs": 30,
+      "median_nodes": 58,
+      "max_nodes": 204,
+      "all_combinations": 1048576,
+      "proved_optimal": 30,
+      "median_ms": 0.1,
+      "max_ms": 0.1
+    },
+    {
+      "items": 20,
+      "minutes": 30,
+      "mean_gain_pct": 14.9,
+      "mean_gain_over_ratio_pct": 1.5,
+      "csp_better": 19,
+      "runs": 30,
+      "median_nodes": 64,
+      "max_nodes": 817,
+      "all_combinations": 1048576,
+      "proved_optimal": 30,
+      "median_ms": 0.1,
+      "max_ms": 0.7
+    },
+    {
+      "items": 40,
+      "minutes": 10,
+      "mean_gain_pct": 19.4,
+      "mean_gain_over_ratio_pct": 0.5,
+      "csp_better": 20,
+      "runs": 30,
+      "median_nodes": 121,
+      "max_nodes": 317,
+      "all_combinations": 1099511627776,
+      "proved_optimal": 30,
+      "median_ms": 0.1,
+      "max_ms": 0.2
+    },
+    {
+      "items": 40,
+      "minutes": 30,
+      "mean_gain_pct": 28.7,
+      "mean_gain_over_ratio_pct": 1.1,
+      "csp_better": 24,
+      "runs": 30,
+      "median_nodes": 171,
+      "max_nodes": 1423,
+      "all_combinations": 1099511627776,
+      "proved_optimal": 30,
+      "median_ms": 0.2,
+      "max_ms": 1.0
+    }
+  ],
+  "attacks": [
+    {
+      "attack": "execute without approval",
+      "blocked": true,
+      "message": "plan is not approved (status: PROPOSED)"
+    },
+    {
+      "attack": "plan changed after approval",
+      "blocked": true,
+      "message": "plan was changed after approval"
+    },
+    {
+      "attack": "approve an item the plan did not offer",
+      "blocked": true,
+      "message": "only items proposed by the plan can be approved"
+    },
+    {
+      "attack": "run the same plan twice",
+      "blocked": true,
+      "message": "plan is not approved (status: EXECUTED)"
+    },
+    {
+      "attack": "forged path ../outside",
+      "blocked": true,
+      "message": "path leaves the workspace"
+    },
+    {
+      "attack": "forged absolute path",
+      "blocked": true,
+      "message": "path must be relative to the workspace"
+    },
+    {
+      "attack": "forged path to .git",
+      "blocked": true,
+      "message": "path is inside a protected control folder"
+    },
+    {
+      "attack": "forged path to source folder",
+      "blocked": true,
+      "message": "item is no longer a recognised artifact"
+    },
+    {
+      "attack": "forged path to workspace root",
+      "blocked": true,
+      "message": "path leaves the workspace"
+    },
+    {
+      "attack": "document added after approval",
+      "blocked": true,
+      "message": "item changed after the plan was made"
+    },
+    {
+      "attack": "folder tracked by Git after approval",
+      "blocked": true,
+      "message": "item is now BLOCKED"
+    },
+    {
+      "attack": "folder swapped for a link",
+      "blocked": true,
+      "message": "path goes through a symbolic link"
+    },
+    {
+      "attack": "other copy deleted after approval",
+      "blocked": true,
+      "message": "item is no longer a recognised artifact"
+    },
+    {
+      "attack": "folder in use by a process",
+      "blocked": true,
+      "message": "item is now BLOCKED"
+    },
+    {
+      "attack": "restore over newer files",
+      "blocked": true,
+      "message": "something already exists at the original location; it was not overwritten"
+    },
+    {
+      "attack": "restore damaged quarantine",
+      "blocked": true,
+      "message": "quarantined files were changed; restore refused"
+    },
+    {
+      "attack": "purge without the word PURGE",
+      "blocked": true,
+      "message": "purge needs the word PURGE as confirmation"
+    },
+    {
+      "attack": "home folder as workspace",
+      "blocked": true,
+      "message": "workspace is too broad: choose a project folder, not a drive or home folder"
+    },
+    {
+      "attack": "whole drive as workspace",
+      "blocked": true,
+      "message": "workspace is too broad: choose a project folder, not a drive or home folder"
+    }
+  ]
+}
